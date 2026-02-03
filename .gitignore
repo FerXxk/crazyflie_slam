@@ -1,0 +1,10 @@
+# ROS 2 workspaces
+build/
+install/
+log/
+
+# Generated mapping and debug files
+*.gv
+*.pdf
+*.pgm
+*.yaml
